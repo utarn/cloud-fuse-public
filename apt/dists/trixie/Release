@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Fri, 11 Dec 2026 20:23:06 +0000
+Description: Cloud Fuse package repository (trixie)
+Label: Cloud Fuse
+Origin: Cloud Fuse
+Suite: trixie
+MD5Sum:
+ 01f92a7c37a3da755f69fa8cece16972              202 Release
+ 635c314ff45da32accddf8740962d3ab             1789 main/binary-amd64/Packages
+ 46a62ff87b6446da291192a8d419d567              936 main/binary-amd64/Packages.gz
+ 0a186e2bea98deb9556240d4a17f4852             1789 main/binary-arm64/Packages
+ c0b48e75e8106a7b208f82da22753e80              928 main/binary-arm64/Packages.gz
+SHA1:
+ 13d1b220f1c00c7cfd9e1ac5d7a6f3385c6c263c              202 Release
+ 8d044b03cafc02aff49cb3e905dc0887bac6dc86             1789 main/binary-amd64/Packages
+ acb64ed7ca3a8c25148b6293148298891e23997e              936 main/binary-amd64/Packages.gz
+ 2f16440b58208866a3ffe47cd355f1a94bfdd779             1789 main/binary-arm64/Packages
+ e419c217d63a62927260212fb7bdc4fc1320c8c6              928 main/binary-arm64/Packages.gz
+SHA256:
+ ea4b9e4273e22841a1ba942487ce4ea0e4b0a6c29809dba0a9d6aa24cd303bf9              202 Release
+ 99540764179a4b643294e6ec50946669cf67dca99daacd0ba145a2fa0b8671d2             1789 main/binary-amd64/Packages
+ f9878567219ceae4ea4e05d519c0e5682b58ca6f56b2bd79581c1258aa673ec3              936 main/binary-amd64/Packages.gz
+ a999f4d39dfcb0154715dd4a8fea870c70033885a14637f37ec45d61ac528e3c             1789 main/binary-arm64/Packages
+ 0ee741f55b7b12e57a1c11d57b2e8312be367e1a71f541328cdf72ee5e017cdc              928 main/binary-arm64/Packages.gz
+SHA512:
+ db2584f05fb529b6529559b458a63ac52d0807770f1ba6ec78b60a38941084d306941070a8965387be286af6e77764d033c598694cf526c051ba0a13241f3446              202 Release
+ 1a08ce7d20d72c64ff18d97ab147618c67ab05ac4db2b7b949b2cb92303fab6e811892c9f9fa69d18b87e2ae9566d4e09ca117bdc488eaf89b3dddeebed3d848             1789 main/binary-amd64/Packages
+ 7694a6fe4694fcc96153dcd9236d5787d2bab086b85e277e2b5e95abc2d4faca4491a446528fb18a08d940cf3b99fd4ceb345fb922d444c6d4ce4d6799104acb              936 main/binary-amd64/Packages.gz
+ 3b450a9670a1f33ce06880138f38667796bb6a00f0ad3463d34cc266bf5c3a617c773846d2386e01155c20b0f9ba52d1ba169c77f667633e6e5e4d16c1064fb6             1789 main/binary-arm64/Packages
+ 1b325b6591b3b7e6eb23de7dd004aa9ffb03a7acd4aa7e57bbda8e017b1b4bec415fda4157c90a95a9474db784d2efdd1d9385adab4197e19796e3b456b89a82              928 main/binary-arm64/Packages.gz

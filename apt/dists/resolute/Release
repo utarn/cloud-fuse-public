@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: resolute
+Components: main
+Date: Fri, 11 Dec 2026 20:23:06 +0000
+Description: Cloud Fuse package repository (resolute)
+Label: Cloud Fuse
+Origin: Cloud Fuse
+Suite: resolute
+MD5Sum:
+ f3132f24718bfd5aabe64767e20a4f4f              208 Release
+ 2b0619e09f7f6f9223b832ff4ee0cbd2             1793 main/binary-amd64/Packages
+ db2f278af6624398b0a1c7700fd5e096              933 main/binary-amd64/Packages.gz
+ 754c970eaa5957fc6d810e493cac3d78             1793 main/binary-arm64/Packages
+ 6af350d6de283e3078af125541a4514b              936 main/binary-arm64/Packages.gz
+SHA1:
+ 6a7843e1673b22530bab0c552e3e9f2947ffbd06              208 Release
+ 5e41690b609fdad4afd5b5d58ccfd1a64f11a3dc             1793 main/binary-amd64/Packages
+ eddd622a521b48779e6f0e8a3c1f28d6338c621a              933 main/binary-amd64/Packages.gz
+ e2b1e43c62e88624fdc3c5a078865b0b9d07c616             1793 main/binary-arm64/Packages
+ 824b86e80c6f59d011fbedfa8a2a5a96e23eb9f0              936 main/binary-arm64/Packages.gz
+SHA256:
+ 4f1eadb0e765ed394a75e7625c60e54cc6cc305ddc57674a2425eaf6be735687              208 Release
+ c5da0078835d948a9801a655e19fe775f8801a001161a46607ef7c8abfac88a7             1793 main/binary-amd64/Packages
+ 41f47a85c6acdff997eadc0428c568e8727d28343f415f650d23820af8a3dfc4              933 main/binary-amd64/Packages.gz
+ 2854aa8e4ec650fc0002843db7b53d003c2d3750c74dd17be82bba8d83ad451b             1793 main/binary-arm64/Packages
+ 6a86ba069ccb38fd147c374213eb752c189f6dc96aee2fd00b3d4eaab3dffd75              936 main/binary-arm64/Packages.gz
+SHA512:
+ dabf2f0286783d1bfe1ea15bbe8319af511506f1effe6aaa4c6efcae26464006fe293646e0d275041f63afd843f28a411c6041cbc1f81938a139a94cb2203f23              208 Release
+ 5c443f3cfca9b19b9e91390387030340916f8f6a916415b988abd6a263465f64f372b1b2a547864dad4e11262d9f1987996a68fb294c127d41504ab780251778             1793 main/binary-amd64/Packages
+ e0b7042afbf30c61bfd2ae6f69ed9babfe16a7dd7ba8d4b5e5c1ed6330b17513b85261539f301b138f6b430936d6a95c20f8395dd42f17028eb68de84c2c6092              933 main/binary-amd64/Packages.gz
+ 36b77f059d89e99193af340db760fc08840c26c0eb31505dd660e464c69a1a4e1dd81cc7406bc6730fe27eab6ff38e46d4fb51ab68cccc5efc1cfa1c156b4f3f             1793 main/binary-arm64/Packages
+ ad6aeb479d5a33675acc201eb0222f6f6b8ba995f2b451e37dd4426aa610b59a67424529e782117e893644ac7ea61ec43b9174a46db8cc78b651e94af837dd3c              936 main/binary-arm64/Packages.gz

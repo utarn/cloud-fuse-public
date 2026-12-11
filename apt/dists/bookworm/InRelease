@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: bookworm
+Components: main
+Date: Fri, 11 Dec 2026 20:23:06 +0000
+Description: Cloud Fuse package repository (bookworm)
+Label: Cloud Fuse
+Origin: Cloud Fuse
+Suite: bookworm
+MD5Sum:
+ 5a7909fbda9c621d049befa7f392ea0d              208 Release
+ 10fb4304826bdb8aef97fdd48b4cc101             1793 main/binary-amd64/Packages
+ 438b0348fcb9314daa8408f2d250047b              933 main/binary-amd64/Packages.gz
+ fe5f91a2f63226bf1f3237fa01eff7da             1793 main/binary-arm64/Packages
+ 840b84049541e5e7205a1b565a418e1c              936 main/binary-arm64/Packages.gz
+SHA1:
+ ce37abedce16492e87b9901d0b7e43019ad2a7ff              208 Release
+ b243553fdeb2b304af0d36a585b459b128894d95             1793 main/binary-amd64/Packages
+ 02a81d178684d1b7480f999f3ab7340efb55da8f              933 main/binary-amd64/Packages.gz
+ 56293b5cc9df109e0c823bf53d71a22f15a286a4             1793 main/binary-arm64/Packages
+ dcb7e90f3f0908653742532c7b7de1c8bc7d2aa7              936 main/binary-arm64/Packages.gz
+SHA256:
+ 8cdbdcabc9d852f5fcd59f10090c360322dd12acc17ca007963f7b120e8c57b3              208 Release
+ dafbc1e979e6efbd0e1caaf9db3a7524c844d13ee8688b1962a2d65e809ede7b             1793 main/binary-amd64/Packages
+ 3b6cceb3eaa519b8d02c6a12871459d2a428987046b2fd107f363751c97e39d0              933 main/binary-amd64/Packages.gz
+ e84ba4ef0b2f898d45a4b5e4da23469457c3cce8c32f7c84f67b595e98e25776             1793 main/binary-arm64/Packages
+ c68456073d9d6a6d51a4634bf05b4b7e75d0d83697ea923002a672686d774049              936 main/binary-arm64/Packages.gz
+SHA512:
+ 8ad2f873e2191526ddf4dfef2ad0b75318fc7b92306f6aaf742a5e70475dcfed985127cb0418dd57bb089d9e29b7b1fb2bf56ee9cc0dcd3756ef28f24ee62287              208 Release
+ 1580e6b700ff1657859ddfa3dd836a7c20a4d2f25e101c9d8dbdc3de52aa76b595d257bb65d36d16a3eca562bf2087c1b013e06d03d3178ac6abb5f1c9064155             1793 main/binary-amd64/Packages
+ a42114f6c71ee6e39863b117b790df198c4542d9a923b28f6f631182c518637cb199ee719dbff9580aa06bc90383547337cec99a0934c364e9cf4f1df0ee7583              933 main/binary-amd64/Packages.gz
+ 8fed173b5b97c2cb0debd994df749c4d9b104bd3ff819a687ddfa4d03bb02395fd45b07034b0271a3130cc3453e277b80e66ab54dddf0347d6c8ac9f00b12d2c             1793 main/binary-arm64/Packages
+ d7af98eb05c06c560b43f30d46cab367bb7a100c21d3a7e42fe1cd67bcca8004272b4c846e43551c2b66cdf589ca1e4ea28f9cc61914dab106c3276348748b75              936 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEkiKBxgP4KajV1lgy8j3drHvCqj8FAmscW6oACgkQ8j3drHvC
+qj8iJxAAjVnq7wjsWkpNrrkzUZW9UjryRAlPzIRa4+jn28jl12MPNmqqXZ7mZ0JX
+5ICJTKIDSTUK0TK9CAnmJLeuKLC1Aq1Xqfh4v4JkpF18Dg+lIZW9sfEGkTMc05a3
+4BG5boE03dBlQIoNXY+wdNbqtLC6Yyy+jpQz2G5Ut95q9MdnWJ5xYvMY7Fn02bty
+JJvNX8I+ZEb2uOaNxD8fNaGL3QQDp0QkH37nrvYH5Y27l14o/9a6ilcSCXmvOT69
+OGtW/GOarDAVTXfEPIj8iKliy73y8m82DGhBEvSNvPVGTEjQ2qaVGyU36Xw2ykkH
+AtcmyKvCGcdEmKqSKcSnK2CH8SkMTRl8YJ7rz9QLfSeP4XiAi5SIA0uW+/fJYFoe
+tdIbRGY2+p2E4j/VLhDrsqqJix3SW0v4cYh+DkcfjgtrWHfgVH9FCirt0fhFH/dU
+UlWr8NXDxX/ePqdK5RdtJejFX8pikxjRZUWeYWD6p4JlitgMl9ts8zyONnutO5QD
+wNWtWdxCQjDS175tcx6rkEupSrTIEvS+VmFTSTLVj9Ohlcc5wgVjn9OZgyI3dpdO
+fX4fAtPQ56yHPYuLsp6qDwr6P2K3X0B0zjAUvxlmJ5LwiWChBxp87t0z2Y3RHtAW
+SmZtkz7ewa2iK2OPUIJW05enl7ZDmrxf1/xxQ8XXtZWK7XlCh0Q=
+=1X66
+-----END PGP SIGNATURE-----
