@@ -1,0 +1,4 @@
+# Local runtime configuration and secrets.
+.env
+accounts/*.env
+!accounts/example.env.template

@@ -1,0 +1,49 @@
+# Dedicated macOS deployment for Cloud Fuse (Option B: 1 container, 1 Samba on port 445, multiple shares).
+#
+# All *.env files inside ./accounts/ are started as separate cloud-fuse daemons
+# inside this container and re-exported as separate SMB shares on port 445.
+# Keeps project name `cloud-fuse-desktop` so it reuses the existing
+# `cloud-fuse-desktop_cloud-fuse-state` Docker volume.
+#
+# The published utarn/cloud-fuse:smb image includes /usr/local/bin/serve-multi-smb.sh.
+# The bind mount below runs this checkout's copy so local script changes apply
+# without rebuilding the image.
+
+name: cloud-fuse-desktop
+
+services:
+  cloud-fuse:
+    image: utarn/cloud-fuse:smb
+    entrypoint: ["/usr/local/bin/serve-multi-smb.sh"]
+    privileged: true
+    devices:
+      - /dev/fuse:/dev/fuse
+    security_opt:
+      - apparmor:unconfined
+    ports:
+      # Single SMB port serving all account shares (e.g. //host/google-drive, //host/work)
+      - "${CLOUD_FUSE_SMB_BIND:-0.0.0.0}:${CLOUD_FUSE_SMB_PORT:-445}:445"
+      # OAuth callback port used by `./manage.sh auth <name>`
+      - "127.0.0.1:${CLOUD_FUSE_OAUTH_PORT:-8765}:8765"
+    environment:
+      CLOUD_FUSE_ACCOUNTS_DIR: "/accounts"
+      CLOUD_FUSE_HOST_ACCOUNTS_DIR: "/host-accounts"
+      CLOUD_FUSE_SMB_USER: "${CLOUD_FUSE_SMB_USER:-}"
+      CLOUD_FUSE_SMB_PASSWORD: "${CLOUD_FUSE_SMB_PASSWORD:-}"
+      RUST_LOG: "info"
+    volumes:
+      # All account env files (adding a new account requires no edit to this file).
+      - ./accounts:/accounts:ro
+      # Host license directory and per-account credentials directory.
+      - ${HOME}/.config/cloud-fuse/licenses:/config/licenses:ro
+      - ${HOME}/.config/cloud-fuse:/host-accounts:ro
+      # Multi-share Samba entrypoint (sets fruit:encoding = native and mangled names = no).
+      - ./serve-multi-smb.sh:/usr/local/bin/serve-multi-smb.sh:ro
+      # Persistent per-account state, metadata, and cache (/var/lib/cloud-fuse/<account>).
+      - cloud-fuse-state:/var/lib/cloud-fuse
+    restart: unless-stopped
+    # Enough grace period for up to ~10 account daemons to flush and unmount cleanly.
+    stop_grace_period: 60s
+
+volumes:
+  cloud-fuse-state:
