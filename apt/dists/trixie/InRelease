@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Sat, 26 Dec 2026 01:24:55 +0000
+Description: Cloud Fuse package repository (trixie)
+Label: Cloud Fuse
+Origin: Cloud Fuse
+Suite: trixie
+MD5Sum:
+ 582cc5bad0d3f1386abbb29208d99cdb              202 Release
+ b492f054f641a53a25a96e528fea7017             1789 main/binary-amd64/Packages
+ dd31af14d017f302f64d29f16543ea83              930 main/binary-amd64/Packages.gz
+ 0a186e2bea98deb9556240d4a17f4852             1789 main/binary-arm64/Packages
+ afbd312120ac6ca4c1ab5c98a4fa53e0              928 main/binary-arm64/Packages.gz
+SHA1:
+ 518fc3834eac4929cea01182d3f56bd92fd52efc              202 Release
+ e9746034d286f6ca047512d5947b20147992935f             1789 main/binary-amd64/Packages
+ a77cc1c768b8015badcdf698534cdef9e5aae633              930 main/binary-amd64/Packages.gz
+ 2f16440b58208866a3ffe47cd355f1a94bfdd779             1789 main/binary-arm64/Packages
+ dd477fb42d8e9da251ac84ea05133ee902a290e3              928 main/binary-arm64/Packages.gz
+SHA256:
+ b1f5d8cc48d4b324d473af2b2434cea2e97e8ffdd71d4541c44d28c8fa421fa5              202 Release
+ 572b20421ad0dad712ca8e80d84410504ac1696c078a32dc586f5ec516555685             1789 main/binary-amd64/Packages
+ 082c456748175fa72afbbf249c93676d2a29dcddc597d5719bfc48b29a5a826d              930 main/binary-amd64/Packages.gz
+ a999f4d39dfcb0154715dd4a8fea870c70033885a14637f37ec45d61ac528e3c             1789 main/binary-arm64/Packages
+ e3b7da3992da7ace7c0f4b0949b7163004c6593c981c602ac06e65946ee5ea4b              928 main/binary-arm64/Packages.gz
+SHA512:
+ efa185d64c4dfd8ef6a198f15a24407a538ccd35eef03cfc069d4d1bac96218be3ce2efaa56a1eaf8707750e69746d9710083b16d37d3f7fbdc0dd61fd2bd2e1              202 Release
+ 4cdc95e1e165960b169d75fd373adbf3cb6e4f8dc32a00605103f145a4e62e4fbb42f01527f8dba90c82d8e52b8036331647dbaf6d10be18c467063374a8de0d             1789 main/binary-amd64/Packages
+ 5f3da8c8c1ec74d98082e733d3d4adf5afae8085a42c21ab98fb15b9ff9cfa90e627c8e7b8650c49f55fb2964614db14e5de023ea1080fff06ba643ca055ef7a              930 main/binary-amd64/Packages.gz
+ 3b450a9670a1f33ce06880138f38667796bb6a00f0ad3463d34cc266bf5c3a617c773846d2386e01155c20b0f9ba52d1ba169c77f667633e6e5e4d16c1064fb6             1789 main/binary-arm64/Packages
+ 4c15313b834bf3bdc90eb809de4c56a25283a459e6cbf4204af1b6c5025695df822ecea11e837a4ae7353a6835752e36349c6571fb4111be57c4da1e9121f2e8              928 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEkiKBxgP4KajV1lgy8j3drHvCqj8FAmsvF2cACgkQ8j3drHvC
+qj+ftQ//T7Wo6vqFfGhT7IBI/sSnM7fMPL7YlULmko05TnwwPzS4d+CdaPRbTSyZ
+oYOwM/7OfnKyzkt5hdlbm0Z8YwY+Xsit7yNlGxpDcKhDn7gRjh1nCzpfK0VbY3UO
+HrkufYsZZof86pVfk5rByxKkXwNo66VvTyW/Jrfpbtio3MrybESkBjYEFVyOUQWN
+q7wwKbLjS9GC9gh3H4OIgwxV4tBeScQNpHL7f50dyXUZhNJ/ey8Q7sXX1TMkZPSH
+3CtwV7JCOOrqPiikdbk/HbYYxO2AS57tLDx5LuTt8bZi5OfzmtnUolDnnegX6LZb
+MxRWg1K8VvFXeUPqYDKjSb/6jbPcuFzqQWfvNw8Mn00Zyafy6q6Pr7aLKLkTGunu
+283lBVRRI7lsFiB1pacB234fEmVFz9o3cwVHNRhS4eqYCVaxLqjlB+62a7ygelTC
+dG+sivZdDm6lAOmOGcfn4Co0bE3UFds7fkIwBXe0U0tN+UEGZsX4F4kcWwCIa5kb
+gJHDlNSWD6CxVIHIqZYDti7ybqXbCqpHlC7iAYk/xJhIO6oun5k4yR0dR2jsx+TR
+r0zc8rT7q7+2/IYMhWPnJ8cuJ9h4tH9OL8UPUV7PiCJBsLsJXycBMCgFQlH6E3km
+O8X3JqJjkdCmnvUsJFylQ1oQIwXhemcIeoUGP5vtuDlWMR180T4=
+=smJq
+-----END PGP SIGNATURE-----

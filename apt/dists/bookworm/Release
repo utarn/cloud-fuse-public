@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: bookworm
+Components: main
+Date: Sat, 26 Dec 2026 01:24:55 +0000
+Description: Cloud Fuse package repository (bookworm)
+Label: Cloud Fuse
+Origin: Cloud Fuse
+Suite: bookworm
+MD5Sum:
+ 8b3ad2780057d191574930671d1d3368              208 Release
+ 18d06c5f7c14d8655dceee92bbd26c26             1793 main/binary-amd64/Packages
+ 68f61cb4cbabb7671172514945776a01              933 main/binary-amd64/Packages.gz
+ fe5f91a2f63226bf1f3237fa01eff7da             1793 main/binary-arm64/Packages
+ 6b5aa7ed973302a4975550c45f9ea5c4              936 main/binary-arm64/Packages.gz
+SHA1:
+ 511cbb8bdd23cc2c3c4a2a4a2ebab99649243c1a              208 Release
+ a6c72636c096d373c627371c0050bbe42ebf42a8             1793 main/binary-amd64/Packages
+ 68d679a912ecd406f3eddfd3f6c29dd9112b511b              933 main/binary-amd64/Packages.gz
+ 56293b5cc9df109e0c823bf53d71a22f15a286a4             1793 main/binary-arm64/Packages
+ a2fbc09535cd000813454122471f44490f8e104c              936 main/binary-arm64/Packages.gz
+SHA256:
+ 783a923ee27ef61c8107152006602bbd1f8884f981e4025feb6de625d78f96b5              208 Release
+ 0e53019593b562a239fe6c1ec567d8baebb9eeefd159d31779248572671694f7             1793 main/binary-amd64/Packages
+ fe1139ce072049e0410928dab0c811375c5955714157941cd57096b1043495be              933 main/binary-amd64/Packages.gz
+ e84ba4ef0b2f898d45a4b5e4da23469457c3cce8c32f7c84f67b595e98e25776             1793 main/binary-arm64/Packages
+ 7655f2934219abe542cf42035aaecf17a613551cf0fcb3a145f9c53b55ddaf07              936 main/binary-arm64/Packages.gz
+SHA512:
+ 1c038e70b46217e4864fe0454ee1c5cd10a9a10005e33549b1b01445a334bfecfdb5bf6cf4e88741d300f62df893bf3797f03d52d6198a1ea6610c3dca87fe2a              208 Release
+ 57251cfd9155bedf8efb7bd579db566ad1ba9ddfe394728b10e79ce782b7e3f58031bc471329ac2a9d2f77eb360d97afd42bf8afe4aa653620c4832dd5a6a63c             1793 main/binary-amd64/Packages
+ 368f37b4c81e68d69f296526f03ac7c1daddc7e27cd82a9b39353bea52f8387a18cdeb0608e4759d1f2d575b1825942a79154a6d9c14bbefc5193646125d66a3              933 main/binary-amd64/Packages.gz
+ 8fed173b5b97c2cb0debd994df749c4d9b104bd3ff819a687ddfa4d03bb02395fd45b07034b0271a3130cc3453e277b80e66ab54dddf0347d6c8ac9f00b12d2c             1793 main/binary-arm64/Packages
+ 8f9ee387a32bd08c25865312dadac2b2bd9b8a63ed869523f17f996ab9611afcaa7dba1dd7be013ea7c9e521c2e102d19b6288f225aace7b6f5d402cb945148d              936 main/binary-arm64/Packages.gz

@@ -1,0 +1,42 @@
+Package: cloud-fuse
+Version: 0.5.7
+Architecture: arm64
+Maintainer: Utharn Buranasaksee <utharn.b@rmutsb.ac.th>
+Installed-Size: 11
+Depends: fuse3, ca-certificates, libc6 (>= 2.34)
+Recommends: apparmor
+Filename: pool/resolute/c/cloud-fuse/cloud-fuse_0.5.7_arm64.deb
+Size: 4365038
+MD5sum: 76bea7281d8d6249208fc588971e7d61
+SHA1: 8e24754b0d573f7b48af41331c387cf167b956c2
+SHA256: b2e59d4c55a02b9ce42b0fbe204f9364012b310f2634ecf9d2602c028d330901
+Section: utils
+Priority: optional
+Homepage: https://github.com/utarn/cloud-fuse-public
+Description: mount a remote account as an on-demand FUSE filesystem
+ Cloud Fuse mounts a Google Drive or Cloud Server account as an on-demand,
+ read-write FUSE filesystem.  This package contains the daemon, the
+ cloud-fuse command-line client, and the terminal user interface.
+ .
+ The package installs the cloud-fuse@.service template unit but enables no
+ Instance.  Create one with "cloud-fuse setup <account>".
+
+Package: cloud-fuse-gui
+Version: 0.5.7
+Architecture: arm64
+Maintainer: Utharn Buranasaksee <utharn.b@rmutsb.ac.th>
+Installed-Size: 6
+Depends: cloud-fuse (= 0.5.7), libc6 (>= 2.34), libgl1, libx11-6, libxcursor1, libxrandr2, libxi6, libxinerama1, libwayland-client0, libxkbcommon0, fonts-dejavu-core
+Filename: pool/resolute/c/cloud-fuse/cloud-fuse-gui_0.5.7_arm64.deb
+Size: 2274678
+MD5sum: 9932666841b638581763c3da501b0ad4
+SHA1: 10d2de57746c5c8d63bbd966b8dbdb5ba78a40a6
+SHA256: 3516739878a5094e2afcbaaa2bfa339619dab184f5e5877808da5f293511889c
+Section: utils
+Priority: optional
+Homepage: https://github.com/utarn/cloud-fuse-public
+Description: optional status GUI for Cloud Fuse
+ A single status window showing mount and account state, throughput, Cache
+ usage, and a Needs re-auth banner.  The GUI is optional and the server
+ package never pulls it in.
+
